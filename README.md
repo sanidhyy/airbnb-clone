@@ -149,7 +149,7 @@ Useful resources and libraries that are used in My Portfolio
 - [@types/leaflet.markercluster](https://www.npmjs.com/package/@types/leaflet.markercluster): ^1.5.6
 - [@types/react](https://www.npmjs.com/package/@types/react): ^19.3.0
 - [babel-preset-expo](https://www.npmjs.com/package/babel-preset-expo): ^58.0.26
-- [expo](https://www.npmjs.com/package/expo): ~58.0.26
+- [expo](https://www.npmjs.com/package/expo): ~58.1.5
 - [expo-application](https://www.npmjs.com/package/expo-application): ~58.1.2
 - [expo-auth-session](https://www.npmjs.com/package/expo-auth-session): ~58.0.19
 - [expo-blur](https://www.npmjs.com/package/expo-blur): ~58.0.7
