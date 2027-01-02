@@ -152,7 +152,7 @@ Useful resources and libraries that are used in My Portfolio
 - [expo](https://www.npmjs.com/package/expo): ~58.0.26
 - [expo-application](https://www.npmjs.com/package/expo-application): ~58.1.2
 - [expo-auth-session](https://www.npmjs.com/package/expo-auth-session): ~58.0.19
-- [expo-blur](https://www.npmjs.com/package/expo-blur): ~58.0.6
+- [expo-blur](https://www.npmjs.com/package/expo-blur): ~58.0.7
 - [expo-constants](https://www.npmjs.com/package/expo-constants): ~58.0.16
 - [expo-crypto](https://www.npmjs.com/package/expo-crypto): ~58.0.8
 - [expo-font](https://www.npmjs.com/package/expo-font): ~58.0.12
@@ -169,7 +169,7 @@ Useful resources and libraries that are used in My Portfolio
 - [jest](https://www.npmjs.com/package/jest): ^30.5.2
 - [jest-expo](https://www.npmjs.com/package/jest-expo): ~58.0.15
 - [leaflet](https://www.npmjs.com/package/leaflet): ^1.9.4
-- [leaflet.markercluster](https://www.npmjs.com/package/leaflet.markercluster): ^1.5.3
+- [leaflet.markercluster](https://www.npmjs.com/package/leaflet.markercluster): ^2.0.0
 - [react](https://www.npmjs.com/package/react): 19.3.0
 - [react-dom](https://www.npmjs.com/package/react-dom): 19.3.0
 - [react-native](https://www.npmjs.com/package/react-native): 0.88.1
