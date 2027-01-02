@@ -179,7 +179,7 @@ Useful resources and libraries that are used in My Portfolio
 - [react-native-maps](https://www.npmjs.com/package/react-native-maps): 1.29.11
 - [react-native-reanimated](https://www.npmjs.com/package/react-native-reanimated): 4.7.1
 - [react-native-safe-area-context](https://www.npmjs.com/package/react-native-safe-area-context): ~5.11.1
-- [react-native-screens](https://www.npmjs.com/package/react-native-screens): ~4.30.1
+- [react-native-screens](https://www.npmjs.com/package/react-native-screens): ~4.31.0
 - [react-native-web](https://www.npmjs.com/package/react-native-web): ~0.21.4
 - [react-native-worklets](https://www.npmjs.com/package/react-native-worklets): 0.13.0
 - [react-test-renderer](https://www.npmjs.com/package/react-test-renderer): 19.3.0
