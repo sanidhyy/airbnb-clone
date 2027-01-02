@@ -158,7 +158,7 @@ Useful resources and libraries that are used in My Portfolio
 - [expo-font](https://www.npmjs.com/package/expo-font): ~58.0.12
 - [expo-haptics](https://www.npmjs.com/package/expo-haptics): ~58.0.8
 - [expo-image-picker](https://www.npmjs.com/package/expo-image-picker): ~58.0.10
-- [expo-linking](https://www.npmjs.com/package/expo-linking): ~58.0.17
+- [expo-linking](https://www.npmjs.com/package/expo-linking): ~58.0.18
 - [expo-location](https://www.npmjs.com/package/expo-location): ~58.0.22
 - [expo-router](https://www.npmjs.com/package/expo-router): ~58.0.32
 - [expo-secure-store](https://www.npmjs.com/package/expo-secure-store): ~58.0.3
